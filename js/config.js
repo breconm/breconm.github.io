@@ -14,6 +14,6 @@
    ============================================================ */
 window.SITE_CONFIG = {
   CONTACT_EMAIL: "breconndamamjoh@gmail.com",
-  SUPABASE_URL: "https://YOUR-PROJECT.supabase.co",
-  SUPABASE_PUBLISHABLE_KEY: "YOUR-PUBLISHABLE-KEY"
+  SUPABASE_URL: "https://zdznlxozrlwjgjyagwuk.supabase.co",
+  SUPABASE_PUBLISHABLE_KEY: "sb_publishable_RjUJdo8c8PqkeWMp3RpXbA_CeJciFE1"
 };
