@@ -1,9 +1,0 @@
-Put these files in this folder:
-
-1. resume.pdf    Your résumé, saved as a PDF and named exactly resume.pdf
-                 (the Résumé and Download résumé buttons open this file)
-
-2. headshot.jpg  Optional. A photo of you, ideally square or portrait,
-                 under 500 KB. It replaces the "BN" block in About me.
-
-You can delete this note once both files are here.
