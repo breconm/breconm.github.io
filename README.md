@@ -15,7 +15,7 @@ Live site: https://breconm.github.io
 | `js/data.js` | Blog posts, comments and wall notes (Supabase) |
 | `admin.html` + `js/admin.js` | Private page to write posts and approve notes |
 | `supabase.sql` | Database setup, run once in Supabase |
-| `assets/resume.pdf` | Your résumé PDF (add it) |
+| `assets/resume.pdf` | Your résumé PDF|
 | `assets/headshot.jpg` | Your photo (optional) |
 
 ## Credits
